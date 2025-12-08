@@ -1,6 +1,8 @@
 # Keras Playground
 
-Used for playing and testing with Keras.
+Used for playing and testing AI with Keras.
+
+### Application setup model for stock prices prediction.
 
 Contains:
 - tensor preparation, 
